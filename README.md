@@ -62,3 +62,4 @@ Set a hard rule from day one: Opendevin never commits or pushes on its own. The 
 Opendevin is an open source project distributed under its own license; Windows is a trademark of Microsoft Corporation. Model providers referenced in configuration are the property of their respective owners. Behavior depends on the version and model you configure.
 
 <!-- m:b6ca03c13a -->
+
